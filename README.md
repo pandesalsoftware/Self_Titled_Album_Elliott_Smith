@@ -1,3 +1,5 @@
+<img width="1919" height="1121" alt="Preview" src="https://github.com/user-attachments/assets/ab1ca9a7-2e90-4627-a455-2f943df1ba0f" />
+
 After unzipping the file contents,
 
 To change your Script Editor Theme : 
